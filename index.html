@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Snack Ouarzazate - Le goût qui fait plaisir!">
+    <title>Snack Ouarzazate - Burgers, Frites & Bien Plus</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-content">
+                    <div class="logo">
+                        <h1>🍔 Snack benhamou</h1>
+                    </div>
+                    <!-- Burger Menu Button -->
+                    <button class="burger-menu" id="burger-menu" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <!-- Navigation Links -->
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="#home" class="nav-link">Accueil</a></li>
+                        <li><a href="#menu" class="nav-link">Menu</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+     
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Le goût qui fait plaisir !</h2>
+                    <p>Découvrez nos délicieux burgers, frites croustillantes et boissons rafraîchissantes.</p>
+                    <a href="#menu" class="btn btn-primary">Voir le Menu</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-burger.jp.png" alt="Burger délicieux" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: MENU -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-title">Notre Menu</h2>
+                <p class="section-subtitle">Découvrez nos délicieuses spécialités</p>
+
+                <!-- Menu Categories -->
+                <div class="menu-categories">
+                    <!-- BURGERS CATEGORY -->
+                    <div class="category">
+                        <h3 class="category-title">🍔 Burgers</h3>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/burger-classic.jpg" alt="Burger Classique">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Burger Classique</h4>
+                                    <p>Pain moelleux, steak 150g, salade, tomate, oignon, sauce spéciale</p>
+                                    <div class="item-footer">
+                                        <span class="price">45 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/burger-double.jpg" alt="Double Burger">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Double Burger</h4>
+                                    <p>Deux steaks 150g, double fromage, bacon, sauce maison</p>
+                                    <div class="item-footer">
+                                        <span class="price">65 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/burger-spicy.jpg" alt="Burger Épicé">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Burger Épicé</h4>
+                                    <p>Steak 150g, piment jalapeño, fromage, oignon rouge, sauce hot</p>
+                                    <div class="item-footer">
+                                        <span class="price">50 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SANDWICHES CATEGORY -->
+                    <div class="category">
+                        <h3 class="category-title">🥪 Sandwiches</h3>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/sandwich-chicken.jpg" alt="Sandwich Poulet">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Sandwich Poulet</h4>
+                                    <p>Filet de poulet grillé, laitue, tomate, sauce crémeuse</p>
+                                    <div class="item-footer">
+                                        <span class="price">35 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/sandwich-tuna.jpg" alt="Sandwich Thon">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Sandwich Thon</h4>
+                                    <p>Thon frais, mayonnaise, olives, concombre, oignons</p>
+                                    <div class="item-footer">
+                                        <span class="price">40 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/sandwich-merguez.jpg" alt="Sandwich Merguez">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Sandwich Merguez</h4>
+                                    <p>Merguez grillée, sauce harissa, oignon, sauce épicée</p>
+                                    <div class="item-footer">
+                                        <span class="price">38 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DRINKS CATEGORY -->
+                    <div class="category">
+                        <h3 class="category-title">🥤 Boissons</h3>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/drink-cola.jpg" alt="Coca Cola">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Coca Cola</h4>
+                                    <p>Boisson gazeuse classique, 33cl</p>
+                                    <div class="item-footer">
+                                        <span class="price">10 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/drink-juice.jpg" alt="Jus Frais">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Jus Frais</h4>
+                                    <p>Jus d'orange naturel frais pressé, 50cl</p>
+                                    <div class="item-footer">
+                                        <span class="price">15 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/drink-milkshake.jpg" alt="Milkshake">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Milkshake</h4>
+                                    <p>Milkshake saveur vanille, chocolat ou fraise, 40cl</p>
+                                    <div class="item-footer">
+                                        <span class="price">20 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DESSERTS CATEGORY -->
+                    <div class="category">
+                        <h3 class="category-title">🍰 Desserts</h3>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/dessert-fries.jpg" alt="Frites Sucrées">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Frites Sucrées</h4>
+                                    <p>Frites sucre/cannelle ou chocolat, 150g</p>
+                                    <div class="item-footer">
+                                        <span class="price">12 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/dessert-donut.jpg" alt="Beignet">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Beignet</h4>
+                                    <p>Beignet sucré, glaçage au chocolat, 2 pièces</p>
+                                    <div class="item-footer">
+                                        <span class="price">15 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="item-image">
+                                    <img src="images/dessert-icecream.jpg" alt="Glace">
+                                </div>
+                                <div class="item-content">
+                                    <h4>Glace</h4>
+                                    <p>Glace vanille, chocolat ou fraise, boule simple</p>
+                                    <div class="item-footer">
+                                        <span class="price">8 DH</span>
+                                        <button class="btn-order">Commander</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: CONTACT / COMMANDE -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Nous Contacter</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-card">
+                            <span class="info-icon">📍</span>
+                            <h3>Adresse</h3>
+                            <p>Avenue Mohammed VI<br>Marrakech<br>Maroc</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-icon">🕐</span>
+                            <h3>Horaires</h3>
+                            <p>Lundi - Dimanche<br>11:00 - 23:00<br>Dimanche 11:00 - 22:00</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-icon">📱</span>
+                            <h3>Téléphone</h3>
+                            <p>+212 6 00 00 00 00<br>WhatsApp disponible</p>
+                        </div>
+                    </div>
+                    <div class="contact-cta">
+                        <h3>Prêt à commander?</h3>
+                        <p>Cliquez sur le bouton ci-dessous pour ouvrir WhatsApp et passer votre commande !</p>
+                        <a href="#" id="whatsapp-btn" class="btn btn-whatsapp">
+                            📞 Commander sur WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Snack benhamou. Tous droits réservés. | Le goût qui fait plaisir !</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
